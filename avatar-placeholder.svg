@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" width="240" height="280" role="img" aria-label="Shuai Cheng">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#223247"/>
+      <stop offset="55%" stop-color="#1b2636"/>
+      <stop offset="100%" stop-color="#141c28"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6cb6ff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="280" fill="url(#bg)"/>
+  <!-- Subtle topographic contour lines evoking hydrology & earth science -->
+  <g fill="none" stroke="url(#ring)" stroke-width="1.1" opacity="0.55">
+    <path d="M-20 215 Q 55 180, 120 205 T 260 190"/>
+    <path d="M-20 232 Q 65 200, 130 222 T 260 210"/>
+    <path d="M-20 249 Q 75 220, 140 240 T 260 230"/>
+    <circle cx="120" cy="118" r="74" stroke-dasharray="3 5" opacity="0.4"/>
+  </g>
+  <!-- Crisp academic monogram -->
+  <text x="120" y="132" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="60" font-weight="600" letter-spacing="4" fill="#e6edf3">SC</text>
+  <text x="120" y="162" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" letter-spacing="2.4" fill="#8fb8e6">SHUAI CHENG</text>
+</svg>
